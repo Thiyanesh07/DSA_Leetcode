@@ -1,17 +1,18 @@
 class NumArray {
-
-    private int[] nums;
-
+    int[] pre;
     public NumArray(int[] nums) {
-        this.nums = nums;
+            for(int i=1;i<nums.length;i++)
+            {
+                nums[i]+=nums[i-1];
+            }   
+            pre = nums;
     }
     
     public int sumRange(int left, int right) {
-        int sum = 0;
-        for(int i = left; i <= right; i++) sum += nums[i];
-
-        return sum;
-        
+        if(left==0){
+            return pre[right];
+        }
+        return pre[right] - pre[left-1];
     }
 }
 
