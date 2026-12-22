@@ -4,15 +4,15 @@ class Solution {
 
         int[] freq = new int[26];
 
-        // Step 1: Calculate character frequencies
+        
         for (char ch : s.toCharArray()) {
             freq[ch - 'a']++;
         }
 
-        // Step 2: Sort frequencies
+        
         Arrays.sort(freq);
 
-        // Step 3: Count distinct characters
+        
         int distinct = 0;
 
         for (int i = 0; i < 26; i++) {
