@@ -6,7 +6,7 @@ class Solution {
         for(int r = 0; r < nums.length; r++){
             if(nums[r] == 0) z++;
             
-            if(z > k){
+            while(z > k){
                 if(nums[l] == 0) z--;
                 l++;
             }
