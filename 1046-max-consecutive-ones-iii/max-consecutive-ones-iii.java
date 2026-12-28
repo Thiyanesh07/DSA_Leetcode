@@ -6,7 +6,7 @@ class Solution {
         for(int r = 0; r < nums.length; r++){
             if(nums[r] == 0) z++;
             
-            while(z > k){
+            if(z > k){
                 if(nums[l] == 0) z--;
                 l++;
             }
@@ -14,7 +14,7 @@ class Solution {
             int len = r - l + 1;
             best = Math.max(best, len);
         }
-        
+
         return best;
     }
 }
